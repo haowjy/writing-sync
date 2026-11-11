@@ -1,15 +1,23 @@
 # writing-sync
 
-Mars source package. The skill is `skills/writing-sync`: selected local files to
-a remote reading copy and back. Google Drive/Docs is implemented. Other
-destinations (Royal Road and similar) belong here later as **separate skills**.
+Syncs a writer's selected local files to a remote reading copy and brings remote edits
+back. The one skill, `skills/writing-sync`, wraps the `drive-sync` CLI for Google
+Drive/Docs; the code is in its `scripts/drive_sync/`. A new destination (Royal Road and
+similar) is a separate skill in this package, not a mode of this one.
+creative-writing-skills ships this skill in its plugin through
+`[dependencies.writing-sync]` in its own `mars.toml`.
 
-Operational (CLI + workflow resources), not craft. `creative-writing-skills`
-depends on this package with no include filter (`[dependencies.writing-sync]`),
-so its plugin ships the `writing-sync` skill. Whether creative-writing-skills
-should ship it is not decided, and the choice lives in that repo's `mars.toml`,
-not here.
+## Commands
 
 ```bash
-meridian mars check
+# unit tests, offline (~3 min), from skills/writing-sync/
+UV_PROJECT_ENVIRONMENT=/tmp/writing-sync-venv PYTHONDONTWRITEBYTECODE=1 \
+  uv run --locked python -m unittest discover -s tests
+meridian mars check   # package and frontmatter, from the package root
 ```
+
+Keep the environment out of the skill folder: Mars packages that folder, and a `.venv/`
+there fails `mars check` ("authored package entry escapes package root").
+
+`tests/live_*.py` run against production Google services. Ask the user before running
+any of them, and follow `resources/integration-testing.md`.
