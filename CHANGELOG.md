@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-11-16
+
 ### Changed
 - Maintainer material (live integration testing, unit tests, reinstall isolation) moved out of the skill's resources into `skills/writing-sync/tests/TESTING.md`, so no user run loads it.
 
