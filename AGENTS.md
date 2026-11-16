@@ -20,4 +20,4 @@ Keep the environment out of the skill folder: Mars packages that folder, and a `
 there fails `mars check` ("authored package entry escapes package root").
 
 `tests/live_*.py` run against production Google services. Ask the user before running
-any of them, and follow `resources/integration-testing.md`.
+any of them, and follow `skills/writing-sync/tests/TESTING.md`.
