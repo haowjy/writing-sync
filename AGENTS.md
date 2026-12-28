@@ -10,7 +10,7 @@ creative-writing-skills ships this skill in its plugin through
 ## Commands
 
 ```bash
-# unit tests, offline (~3 min), from skills/writing-sync/
+# unit tests, offline with a fake Drive (~3 min), from skills/writing-sync/
 UV_PROJECT_ENVIRONMENT=/tmp/writing-sync-venv PYTHONDONTWRITEBYTECODE=1 \
   uv run --locked python -m unittest discover -s tests
 meridian mars check   # package and frontmatter, from the package root
