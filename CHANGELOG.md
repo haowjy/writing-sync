@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Removed
+- The skill's tests are no longer part of what gets installed. They stay in this repository.
+
 ## [0.2.1] - 2026-11-16
 
 ### Changed
