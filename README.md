@@ -1,5 +1,7 @@
 # writing-sync
 
+> **Archived.** This is no longer maintained and no longer comes with creative-writing-skills. To work with Google Docs from your AI app, use Google's official MCP server or your app's Google Drive connector instead.
+
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
 Keep local Markdown in sync with the copies you actually use.
