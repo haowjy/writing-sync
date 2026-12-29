@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-29
+
 ### Changed
 - `writing-sync` is no longer listed in every chat (`model-invocable: false`). Agents that name it, and writers who run it, still can.
 
