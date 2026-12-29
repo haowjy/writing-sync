@@ -3,6 +3,7 @@ name: writing-sync
 description: >
   Load when syncing selected local files to a remote reading copy, or bringing
   remote edits back into those files. Google Drive/Docs only.
+model-invocable: false
 metadata:
   type: reference
 ---
